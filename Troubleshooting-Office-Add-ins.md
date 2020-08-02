@@ -23,10 +23,10 @@ The tool discovers and reports a lot more information than is available through 
 
 Both AddInSpy and AS support comprehensive configuration, allowing you to specify what type of scan to perform, and what types of data to include in the report. AddInSpy reports are configurable via the UI, whereas AS reports are configurable via command-line switches. Here’s a screenshot of the main AddInSpy window (made small so it fits on this blog):
 
-_(image)_
+![AddInSpy jpg-640x416](https://user-images.githubusercontent.com/287778/89123174-a03da480-d4cd-11ea-9fee-0994c4e9d3c2.jpg)
 
 You can also drill down on individual add-ins if you want, and get a dialog with the data for just one add-in of interest:
 
-_(image)_
+![AddInSpySingle jpg-590x480](https://user-images.githubusercontent.com/287778/89123193-cfecac80-d4cd-11ea-96b5-9d1e0f1a6c00.jpg)
 
 Note: this tool is a work in progress. Please download it, use it, and send me feedback. You can provide feedback (and report any bugs) on the Code Gallery site for the tool, or by posting comments to this blog post. Give it a work-out, and let me know what you think.
