@@ -1,5 +1,5 @@
 > ## AddInSpy - Diagnosing/Troubleshooting Office Add-ins
-> by Andrew Whitechapel, 1 Oct 2008 12:06 AM
+> by Andrew Whitechapel, 1 Oct 2008 12:06 AM  
 > http://blogs.msdn.com/b/andreww/archive/2008/09/30/addinspy.aspx
 
 AddInSpy is a new diagnostic tool for reporting the maximum possible information about all Office add-ins registered on a machine. This is a free (unsupported) download, available on MSDN Code Gallery here. Covering article on MSDN here.
