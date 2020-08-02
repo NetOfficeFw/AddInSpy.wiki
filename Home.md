@@ -1,1 +1,1 @@
-Welcome to the AddInSpy wiki!
+[Troubleshooting Office Add ins](https://github.com/NetOfficeFw/AddInSpy/wiki/Troubleshooting-Office-Add-ins)
